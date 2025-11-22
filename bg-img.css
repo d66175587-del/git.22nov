@@ -6,3 +6,10 @@
     background-size: auto;
     background-position: right;
 }
+.bg2 {
+    background-image: url(./foto/IMAGE\ -\ 2025-11-22T155230.884.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 140vh;
+    background-size: auto;
+}
