@@ -13,3 +13,19 @@
     height: 140vh;
     background-size: auto;
 }
+.bg3 {
+    background-image: url(./foto/IMAGE\ -\ 2025-11-22T202830.051.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+    width: 100%;
+    height: 350px;
+}
+.bg4 {
+    background-image: url(./foto/IMAGE\ -\ 2025-11-22T203307.128.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+    width: 100%;
+    height: 350px;
+    padding-top: 300px;
+    background-position: right;
+}
